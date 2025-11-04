@@ -6,6 +6,7 @@ authors = ["Nikita Dorozhko <nick.dorozhko@yandex.ru>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
+
 python = "^3.13"
 
 

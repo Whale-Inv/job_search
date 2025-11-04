@@ -10,6 +10,7 @@ class AbstractSaver(ABC):
         """
         Абстрактный метод для добавления вакансии
         """
+
         ...
 
     @abstractmethod

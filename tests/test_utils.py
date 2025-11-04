@@ -294,6 +294,7 @@ class TestGetTopVacancies:
     def test_get_top_vacancies_invalid_correction(
         self, mock_input, mock_sorted_vacancies, capfd
     ):
+
         """Тест с невалидным исправлением"""
         result = get_top_vacancies(mock_sorted_vacancies, 10)
 

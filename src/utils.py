@@ -1,5 +1,6 @@
 def filter_vacancies(vacancies_list, filter_words):
     """Функция, которая выбирает вакансии по заданным ключевым словам"""
+
     if not filter_words:
         return vacancies_list
 

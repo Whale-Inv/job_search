@@ -104,6 +104,7 @@ class Vacancy:
         """
         Метод возвращает список объектов класса
         """
+
         vacancies_obj: list = []
         for vacancy in vacancies:
             id_ = int(vacancy["id"])

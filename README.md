@@ -28,6 +28,7 @@ cd job_search
 poetry install
 ```
 ##  Быстрый старт
+
 ### Базовое использование
 ```
 from src.headhunter_api import HeadHunterAPI

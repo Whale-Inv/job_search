@@ -80,6 +80,7 @@ class TestJSONSaver:
         assert content == []
 
     def test_initialize_file_preserves_existing_content(self, temp_file):
+
         """Тест, что _initialize_file не перезаписывает существующий контент"""
         # Сначала записываем данные
         test_data = [{"name": "Test Vacancy"}]

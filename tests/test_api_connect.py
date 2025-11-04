@@ -133,6 +133,7 @@ class TestHeadHunterAPI:
     @patch("src.api_connect.requests.get")
     def test_different_keywords(self, mock_get, hh_api, keyword, mock_vacancy_data):
         """Тест с различными ключевыми словами"""
+
         mock_response = Mock()
         mock_response.status_code = 200
         mock_response.json.return_value = mock_vacancy_data

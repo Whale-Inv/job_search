@@ -4,6 +4,7 @@ import requests
 
 
 class Parser(ABC):
+
     """Абстрактный метод для работы с API hh.ru"""
 
     @abstractmethod

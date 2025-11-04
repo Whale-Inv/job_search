@@ -6,6 +6,7 @@ from src.vacancy import Vacancy
 class TestVacancyInitialization:
     """Тесты инициализации класса Vacancy"""
 
+
     def test_initialization_valid_data(self):
         """Тест инициализации с валидными данными"""
         vacancy = Vacancy(
